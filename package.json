@@ -9,7 +9,7 @@
   "author": "Bagolagona",
   "license": "MIT",
   "devDependencies": {
-    "browser-sync": "^2.26.7",
+    "browser-sync": "^3.0.4",
     "del": "^5.0.0",
     "gulp-autoprefixer": "^6.1.0",
     "gulp-babel": "^6.1.2",
